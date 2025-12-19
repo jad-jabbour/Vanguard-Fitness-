@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vanguard Fitness - Elite Training Club",
+  "description": "A high-performance gym website featuring class schedules, expert trainers, membership plans, and an AI-powered fitness assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
